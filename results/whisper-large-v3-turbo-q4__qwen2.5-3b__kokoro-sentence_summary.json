@@ -1,0 +1,54 @@
+{
+  "run": "whisper-large-v3-turbo-q4__qwen2.5-3b__kokoro-sentence",
+  "config": {
+    "stt_model": "mlx-community/whisper-large-v3-turbo-q4",
+    "llm_model": "qwen2.5:3b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "kokoro",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": false
+  },
+  "turns": 10,
+  "total_ms_median": 2707.0,
+  "total_ms_p90": 3169,
+  "under_1s": 0,
+  "stages_ms_median": {
+    "vad": 243.0,
+    "stt": 1029.0,
+    "turn end": 1.0,
+    "llm first token": 106.5,
+    "tts first audio": 1314.5,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    326,
+    328,
+    346
+  ],
+  "bargein_stop_after_vad_ms": [
+    5,
+    7,
+    5
+  ],
+  "history_after_bargein": [
+    {
+      "role": "assistant",
+      "content": "Why don't scientists trust atoms? Because they make up everything."
+    },
+    {
+      "role": "assistant",
+      "content": "In Tokyo, it's currently 10:30 PM. Now, let's continue the story about the dragon who learns to bake bread."
+    },
+    {
+      "role": "assistant",
+      "content": "Sure, I can tell the story later. What time is it in Tokyo?"
+    },
+    {
+      "role": "assistant",
+      "content": "What time is it in Tokyo?"
+    }
+  ]
+}

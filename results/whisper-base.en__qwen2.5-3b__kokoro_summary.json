@@ -1,0 +1,54 @@
+{
+  "run": "whisper-base.en__qwen2.5-3b__kokoro",
+  "config": {
+    "stt_model": "mlx-community/whisper-base.en-mlx",
+    "llm_model": "qwen2.5:3b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "kokoro",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": true
+  },
+  "turns": 10,
+  "total_ms_median": 1780.5,
+  "total_ms_p90": 2101,
+  "under_1s": 0,
+  "stages_ms_median": {
+    "vad": 252.5,
+    "stt": 104.0,
+    "turn end": 97.0,
+    "llm first token": 111.5,
+    "tts first audio": 1209.5,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    346,
+    346,
+    346
+  ],
+  "bargein_stop_after_vad_ms": [
+    4,
+    4,
+    4
+  ],
+  "history_after_bargein": [
+    {
+      "role": "assistant",
+      "content": "I don't have real-time clock access, but you can check it online."
+    },
+    {
+      "role": "assistant",
+      "content": "In a faraway kingdom,"
+    },
+    {
+      "role": "assistant",
+      "content": "I can't check real-time clock info here, but you can look it up online."
+    },
+    {
+      "role": "assistant",
+      "content": "Sure, here\u2019s a long story: \n\nIn a distant kingdom, there lived a dragon named Zephyr who roamed the skies and was feared by all. Zephyr was as wise as he was fierce, but he was a solitary creature, rarely venturing beyond the peaks of the highest mountains. One day, a young apprentice baker named Luna stumbled upon Zephyr\u2019s lair while on a quest to find the mythical Book of Flavors, rumored to be hidden within the dragon\u2019s cavern. \n\nZephyr, intrigued by Luna\u2019s curiosity and the warmth of her smile, agreed to teach her how to bake bread. The dragon explained that bread was a gift from the earth, a testament to the harmony between nature and humanity. Zephyr shared his knowledge, teaching Luna the art of kneading dough, the importance of patience, and how to listen to the earth\u2019s whispers. \n\nAs days turned into weeks, Zephyr and Luna collaborated on creating bread that not only tasted divine but also had the power to heal the wounds of the kingdom. The bread had a magical quality, and soon the people started to see their once-terrifying dragon as a guardian, not a threat. \n\nHowever, Zephyr\u2019s newfound role as a baker caused him to question his place in the kingdom. He began to wonder if his old ways were truly right, or if perhaps there was more to the world than just destruction and destruction. Luna, seeing the depth of Zephyr\u2019s transformation, encouraged him to embrace his dual nature, teaching him that sometimes, the best way to heal the world is through love, kindness, and the simple act of sharing. \n\nIn the end, Zephyr and Luna created the most magnificent loaf of bread, which they named the Unity Loaf. They shared this loaf with the entire kingdom, bringing joy, healing, and a sense of unity. The people loved them for their kindness and their dragon\u2019s new-found wisdom, and the kingdom prospered in a way that Zephyr could never have imagined."
+    }
+  ]
+}

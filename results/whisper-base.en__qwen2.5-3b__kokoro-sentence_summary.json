@@ -1,0 +1,56 @@
+{
+  "run": "whisper-base.en__qwen2.5-3b__kokoro-sentence",
+  "config": {
+    "stt_model": "mlx-community/whisper-base.en-mlx",
+    "llm_model": "qwen2.5:3b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "kokoro",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": false
+  },
+  "turns": 10,
+  "total_ms_median": 1962.0,
+  "total_ms_p90": 2573,
+  "under_1s": 0,
+  "stages_ms_median": {
+    "vad": 243.0,
+    "stt": 102.5,
+    "turn end": 98.5,
+    "llm first token": 112.5,
+    "tts first audio": 1411.5,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    345,
+    345,
+    347,
+    347
+  ],
+  "bargein_stop_after_vad_ms": [
+    3,
+    3,
+    5,
+    5
+  ],
+  "history_after_bargein": [
+    {
+      "role": "assistant",
+      "content": "Why don't scientists trust atoms? Because they make up everything."
+    },
+    {
+      "role": "assistant",
+      "content": "In Tokyo, it's 7 PM. Now, let's finish the story about the dragon who learns to bake bread. Once upon a time, in a faraway kingdom, there was a fierce dragon who lived in a cave by the sea. Despite his fiery nature, he was lonely and often grumbled about the lack of companionship. One day, a kind old wizard appeared and offered the dragon a choice: either he could remain a dragon, or he could learn to bake bread. The dragon thought about it for a long time, considering his fiery temper and the cold, hard surface of the world. Finally, he decided to take up the challenge. He went to a nearby village and saw a baker who was skilled at making bread."
+    },
+    {
+      "role": "assistant",
+      "content": "In Tokyo, it's currently 3 PM. The story was about a dragon who learned to bake bread."
+    },
+    {
+      "role": "assistant",
+      "content": "In Tokyo, it's 5 PM now."
+    }
+  ]
+}

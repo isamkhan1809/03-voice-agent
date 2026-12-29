@@ -1,0 +1,54 @@
+{
+  "run": "whisper-base.en__qwen2.5-1.5b__piper",
+  "config": {
+    "stt_model": "mlx-community/whisper-base.en-mlx",
+    "llm_model": "qwen2.5:1.5b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "piper",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": true
+  },
+  "turns": 10,
+  "total_ms_median": 853.0,
+  "total_ms_p90": 988,
+  "under_1s": 9,
+  "stages_ms_median": {
+    "vad": 244.0,
+    "stt": 104.5,
+    "turn end": 96.5,
+    "llm first token": 86.5,
+    "tts first audio": 309.0,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    327,
+    328,
+    347
+  ],
+  "bargein_stop_after_vad_ms": [
+    4,
+    5,
+    4
+  ],
+  "history_after_bargein": [
+    {
+      "role": "assistant",
+      "content": "I'm sorry, I can't assist with that."
+    },
+    {
+      "role": "assistant",
+      "content": "Once upon a time,"
+    },
+    {
+      "role": "assistant",
+      "content": "The current time in Tokyo is 10: 45 AM."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry, but I can't assist with that."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "run": "whisper-base.en__qwen2.5-3b__piper",
+  "config": {
+    "stt_model": "mlx-community/whisper-base.en-mlx",
+    "llm_model": "qwen2.5:3b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "piper",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": true
+  },
+  "turns": 10,
+  "total_ms_median": 949.5,
+  "total_ms_p90": 1087,
+  "under_1s": 5,
+  "stages_ms_median": {
+    "vad": 252.5,
+    "stt": 101.5,
+    "turn end": 100.0,
+    "llm first token": 124.5,
+    "tts first audio": 396.5,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    326,
+    325,
+    346
+  ],
+  "bargein_stop_after_vad_ms": [
+    4,
+    4,
+    5
+  ],
+  "history_after_bargein": [
+    {
+      "role": "assistant",
+      "content": "In a faraway land,"
+    },
+    {
+      "role": "assistant",
+      "content": "I don't have real-time access to time. You can check it online or on a device."
+    },
+    {
+      "role": "assistant",
+      "content": "In a faraway land,"
+    },
+    {
+      "role": "assistant",
+      "content": "I can't check current times, but Tokyo time can be found online."
+    }
+  ]
+}

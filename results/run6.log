@@ -1,0 +1,61 @@
+2026-12-29 16:00:25.498 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.19.0 (Python 3.13.1 (v3.13.1:06714517797, Dec  3 2024, 14:00:22) [Clang 15.0.0 (clang-1500.3.9.4)]) ᓚᘏᗢ
+run: whisper-base.en__qwen2.5-1.5b__piper
+2026-12-29 16:00:37.870 | WARNING  | pipecat.services.stt_service:service_metadata_frame:889 - WhisperSTTServiceMLX#0: ttfs_p99_latency not set, using default 1.0s
+warmup (loads models, not counted)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2056.54it/s]
+  turn  7996 ms  {'vad': 243, 'stt': 86, 'turn end': 116, 'llm first token': 7366, 'tts first audio': 185, 'playout': 1}  «Can you hear me?»
+  turn   749 ms  {'vad': 282, 'stt': 99, 'turn end': 102, 'llm first token': 89, 'tts first audio': 176, 'playout': 1}  «What is the capital of France?»
+  turn   940 ms  {'vad': 242, 'stt': 106, 'turn end': 95, 'llm first token': 81, 'tts first audio': 413, 'playout': 3}  «Give me one tip for sleeping better.»
+  turn   729 ms  {'vad': 283, 'stt': 106, 'turn end': 95, 'llm first token': 84, 'tts first audio': 160, 'playout': 1}  «How many legs does a spider have?»
+  turn   863 ms  {'vad': 244, 'stt': 106, 'turn end': 95, 'llm first token': 81, 'tts first audio': 336, 'playout': 1}  «What should I cook for dinner tonight?»
+  turn   988 ms  {'vad': 223, 'stt': 102, 'turn end': 99, 'llm first token': 223, 'tts first audio': 339, 'playout': 2}  «Why is the sky blue?»
+  turn   639 ms  {'vad': 244, 'stt': 102, 'turn end': 99, 'llm first token': 93, 'tts first audio': 99, 'playout': 1}  «Can you recommend a good book?»
+  turn   929 ms  {'vad': 244, 'stt': 111, 'turn end': 90, 'llm first token': 199, 'tts first audio': 284, 'playout': 1}  «What's a fun fact about octopuses?»
+  turn   843 ms  {'vad': 223, 'stt': 103, 'turn end': 98, 'llm first token': 83, 'tts first audio': 334, 'playout': 1}  «How far away is the moon?»
+  turn  1087 ms  {'vad': 244, 'stt': 111, 'turn end': 90, 'llm first token': 121, 'tts first audio': 519, 'playout': 1}  «What is the boiling point of water?»
+  turn   707 ms  {'vad': 245, 'stt': 102, 'turn end': 100, 'llm first token': 79, 'tts first audio': 180, 'playout': 1}  «Tell me a short joke.»
+  turn   803 ms  {'vad': 262, 'stt': 125, 'turn end': 76, 'llm first token': 65, 'tts first audio': 273, 'playout': 1}  «Tell me a long story about a dragon who learns to bake bread.»
+  barge-in: audio stopped 327 ms after you started talking
+  turn   738 ms  {'vad': 222, 'stt': 106, 'turn end': 96, 'llm first token': 67, 'tts first audio': 247, 'playout': 1}  «What time is it in Tokyo?»
+  turn   648 ms  {'vad': 244, 'stt': 117, 'turn end': 84, 'llm first token': 88, 'tts first audio': 115, 'playout': 1}  «Tell me a long story about a dragon who learns to bake bread.»
+  barge-in: audio stopped 328 ms after you started talking
+  turn   737 ms  {'vad': 222, 'stt': 105, 'turn end': 96, 'llm first token': 95, 'tts first audio': 217, 'playout': 1}  «What time is it in Tokyo?»
+  turn   938 ms  {'vad': 222, 'stt': 117, 'turn end': 84, 'llm first token': 91, 'tts first audio': 422, 'playout': 1}  «Tell me a long story about a dragon who learns to bake bread.»
+  barge-in: audio stopped 347 ms after you started talking
+  turn   796 ms  {'vad': 242, 'stt': 101, 'turn end': 101, 'llm first token': 93, 'tts first audio': 259, 'playout': 1}  «What time is it in Tokyo?»
+{
+  "run": "whisper-base.en__qwen2.5-1.5b__piper",
+  "config": {
+    "stt_model": "mlx-community/whisper-base.en-mlx",
+    "llm_model": "qwen2.5:1.5b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "piper",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": true
+  },
+  "turns": 10,
+  "total_ms_median": 853.0,
+  "total_ms_p90": 988,
+  "under_1s": 9,
+  "stages_ms_median": {
+    "vad": 244.0,
+    "stt": 104.5,
+    "turn end": 96.5,
+    "llm first token": 86.5,
+    "tts first audio": 309.0,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    327,
+    328,
+    347
+  ],
+  "bargein_stop_after_vad_ms": [
+    4,
+    5,
+    4
+  ]
+}

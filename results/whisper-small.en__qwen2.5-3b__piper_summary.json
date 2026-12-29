@@ -1,0 +1,54 @@
+{
+  "run": "whisper-small.en__qwen2.5-3b__piper",
+  "config": {
+    "stt_model": "mlx-community/whisper-small.en-mlx",
+    "llm_model": "qwen2.5:3b",
+    "llm_base_url": "http://localhost:11434/v1",
+    "tts": "piper",
+    "tts_voice": "",
+    "vad_stop_secs": 0.2,
+    "turn_timeout_secs": 0.2,
+    "smart_turn": false,
+    "fast_first_chunk": true
+  },
+  "turns": 10,
+  "total_ms_median": 1029.0,
+  "total_ms_p90": 1140,
+  "under_1s": 5,
+  "stages_ms_median": {
+    "vad": 243.5,
+    "stt": 253.0,
+    "turn end": 1.0,
+    "llm first token": 101.0,
+    "tts first audio": 443.5,
+    "playout": 1.0
+  },
+  "bargein_stop_ms": [
+    339,
+    344,
+    326
+  ],
+  "bargein_stop_after_vad_ms": [
+    17,
+    5,
+    4
+  ],
+  "history_after_bargein": [
+    {
+      "role": "assistant",
+      "content": "I don't have real-time information, you'll need to look it up."
+    },
+    {
+      "role": "assistant",
+      "content": "It looks like you're switching topics. I can tell you the time in Tokyo, but I won't be able to tell you a long story about a dragon learning to bake bread right now. The time in Tokyo is 14:30 (4:30 PM) right now. If you want the story, I can continue that."
+    },
+    {
+      "role": "assistant",
+      "content": "Once upon a time,"
+    },
+    {
+      "role": "assistant",
+      "content": "It looks like you want information now. The current time in Tokyo is 14:30 (4:30 PM). If you're ready for a story, I can continue the tale about the dragon and baking."
+    }
+  ]
+}
