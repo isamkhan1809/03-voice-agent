@@ -104,3 +104,7 @@ Hugging Face). The first turn of each run loads them and is left out of the numb
 - The "turn end" rule is simple (0.2 s of silence after VAD). It is fast but can cut you off if
   you pause mid-sentence; `SMART_TURN=1` switches to Pipecat's Smart Turn model, which is
   smarter about pauses and slower.
+
+---
+
+Part of a series of three hard AI projects: [01 · LLM from scratch](https://github.com/isamkhan1809/01-llm-from-scratch) · [02 · AI code reviewer](https://github.com/isamkhan1809/02-ai-code-reviewer) · [03 · real-time voice agent](https://github.com/isamkhan1809/03-voice-agent)
